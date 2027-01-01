@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f8ff">
+<meta name="description" content="大肥鱼 Big Fat Fish 的 48 张透明贴纸。按场景挑选，搜索文件名或心情，复制或下载两种尺寸的 PNG。">
+<title>大肥鱼表情包 · Big Fat Fish</title>
+<link rel="icon">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#232b55;--gray:#516284;--blue:#4157ae;--line:#d8e2f6;--paper:#f5f8ff}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+button,input,a{font:inherit;color:inherit}
+button,a{cursor:pointer;text-decoration:none;touch-action:manipulation}
+button{border:0;padding:0;background:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #3f71d6;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
+[hidden]{display:none!important}
+.page{width:min(1392px,93%);margin:auto}
+header,.brand,.tools,nav,.meta,.row,.navbtn,.copy,a,.search,footer,.close{display:flex;align-items:center}
+header,footer,.meta,.tools{justify-content:space-between}
+header{gap:16px;padding:30px 0 24px}
+.brand{gap:14px}
+.brand img{display:block;width:72px;height:auto;filter:drop-shadow(0 3px 3px #2e4a852b)}
+h1,h2,p{margin:0}
+h1{font-size:28px;line-height:1.35;letter-spacing:.03em;font-weight:850}
+.eyebrow{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.22em;margin-top:3px}
+.search{padding:0 16px;gap:10px;width:min(340px,42%);height:46px;color:var(--gray);background:white;border:1px solid #d2dff3;border-radius:16px}
+.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px #4b77c824}
+.search input{padding:0;min-width:0;background:none;border:0;outline:none;flex:1;color:var(--ink)}
+.search input::placeholder{color:var(--gray)}
+kbd{padding:1px 6px;border:1px solid var(--line);border-radius:5px;font:13px monospace;background:var(--paper)}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,27vw,382px);gap:26px;align-items:start}
+.tools{gap:8px;margin-bottom:16px}
+nav{gap:3px}
+nav button{height:39px;padding:0 clamp(12px,1.2vw,22px);font-weight:600;color:var(--gray);border-radius:22px;white-space:nowrap}
+nav button:hover{background:#e0eafe}
+nav [aria-pressed=true],nav [aria-pressed=true]:hover{background:var(--ink);color:white}
+#count{font-size:14px;color:var(--gray);white-space:nowrap;font-variant-numeric:tabular-nums}
+#items{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}
+.tile{display:flex;align-items:center;flex-direction:column;gap:6px;padding:8px 5px 9px;border-radius:18px;background:linear-gradient(165deg,#dfebfc 0%,#edf5ff 60%,#eff5ff 100%);border:1px solid #d9e5fa;font-size:14px;font-weight:560;transition:background .15s,border-color .15s}
+.tile img{display:block;width:96%;aspect-ratio:1;max-width:126px;filter:drop-shadow(0 3px 2px #21305b20);transition:transform .2s ease}
+.tile[aria-pressed=true]{background:#cbdffb;border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue);color:#20377c}
+@media(hover:hover){.tile:hover{border-color:#92b5e9}.tile:hover img{transform:translateY(-3px) rotate(-4deg) scale(1.04)}}
+#side{position:sticky;top:18px}
+.preview{background:white;padding:14px 14px 17px;border:1px solid var(--line);border-radius:30px;box-shadow:0 14px 40px -25px #31498d60}
+.art{overflow:hidden;position:relative;display:grid;place-items:center;isolation:isolate;border-radius:19px;aspect-ratio:1;background:radial-gradient(ellipse at bottom right,#bcf0f0,transparent 72%),linear-gradient(135deg,#b9c7f5,#dce9ff)}
+.art::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 11% 10%,#ffffff45 0 7px,#ffffffa0 7.5px 9px,transparent 9.5px),radial-gradient(circle at 17% 6%,#ffffffa8 3px,transparent 3.5px),radial-gradient(circle at 91% 79%,#ffffff85 4px,transparent 5px),radial-gradient(circle at 85% 88%,#ffffff38 9px,#ffffffa0 9.5px 11px,transparent 11.5px),radial-gradient(circle at 92% 93%,#ffffff99 2px,transparent 3px)}
+.art img{width:90%;max-width:320px;display:block;aspect-ratio:1;filter:drop-shadow(0 9px 6px #25396430)}
+.meta{margin:18px 4px;text-align:center}
+h2{font-size:23px;font-weight:800;line-height:1.35}
+#slug{display:block;font:13px/1.6 ui-monospace,monospace;color:var(--gray);margin-top:4px}
+.navbtn,.close{border-radius:50%;justify-content:center;background:#ebf2ff;color:#3d5598;width:37px;height:37px;flex:none}
+.navbtn:disabled{opacity:.32;cursor:default}
+.navbtn:hover:not(:disabled),.close:hover,a:hover{background:#deebff;color:#294699}
+.row,.copy,a{gap:8px;justify-content:center}
+.copy,a{height:46px;border-radius:14px;font-weight:650}
+.copy{width:100%;background:var(--blue);color:white;font-size:16px}
+.copy:hover{background:#314596}
+.copy:disabled{opacity:.6}
+.row{margin-top:9px}
+a{flex:1;border:1px solid var(--line);font-size:14px;color:#304169}
+a svg{width:17px}
+#message{font-size:14px;color:var(--blue);text-align:center;margin-top:11px}
+#local-help{font-size:13px;line-height:1.65;color:var(--gray);margin:10px 4px 0}
+footer{border-top:1px solid var(--line);margin:32px 0 0;padding:20px 0 26px;color:var(--gray);font-size:13px;gap:14px;flex-wrap:wrap;line-height:1.8}
+footer button,#clear{color:var(--blue);font-weight:600}
+#empty{text-align:center;padding:48px 0 80px}
+#empty p{margin:12px 0;color:var(--gray)}
+dialog{padding:0;background:transparent;border:none;width:min(385px,92%);max-height:95dvh;border-radius:30px;color:inherit}
+dialog::backdrop{background:#1f2e527a;backdrop-filter:blur(4px)}
+.close{position:absolute;z-index:2;right:23px;top:23px;background:#fff}
+body:has(dialog[open]){overflow:hidden}
+@media(min-width:1360px){#items{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:1280px){#items{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:1100px){#items{grid-template-columns:repeat(5,minmax(0,1fr))}main{gap:18px}nav button{padding:0 10px}}
+@media(max-width:960px){main{display:block}#side{display:none}#items{grid-template-columns:repeat(6,minmax(0,1fr))}.page{width:94%}nav button{padding:0 14px}}
+@media(max-width:720px){#items{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}h1{font-size:23px}.brand{gap:8px}.brand img{width:58px}.search{width:44%;font-size:14px}kbd{display:none}nav button{padding:0 12px}}
+@media(max-width:600px){
+  header{flex-direction:column;gap:14px;padding:18px 0 12px}.page{width:92%}.search{width:100%;height:44px;font-size:16px}
+  #items{grid-template-columns:repeat(4,minmax(0,1fr))}.tile{gap:3px;font-size:12px;padding:7px 2px;border-radius:14px}
+  nav{justify-content:space-between;flex:1;gap:0}nav button{height:35px;padding:0 2.2vw;font-size:14px}
+  #count{position:absolute;clip-path:inset(50%)}.tools{margin-bottom:12px}footer{font-size:12px}
+}
+@media(max-width:440px){#items{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{font-size:14px}nav button{padding:0 1.65vw}}
+@media(max-width:350px){nav button,.tile{font-size:12px}a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.tile:hover img{transform:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand">
+      <img id="brand-mark" alt="" width="72" height="72">
+      <div><h1>大肥鱼表情包</h1><p class="eyebrow" lang="en">BIG FAT FISH</p></div>
+    </div>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="搜索表情" placeholder="搜心情、场景或文件名" autocomplete="off"><kbd>/</kbd></label>
+  </header>
+  <main>
+    <section aria-label="贴纸列表">
+      <div class="tools"><nav aria-label="按分类筛选"></nav><span id="count" role="status"></span></div>
+      <div id="items"></div>
+      <div id="empty" hidden><img width="128" alt=""><p>没找到这张表情，换个词试试？</p><button id="clear">查看全部</button></div>
+    </section>
+    <aside id="side">
+      <section class="preview" aria-label="表情预览">
+        <div class="art">
+          <img id="large" alt="大肥鱼收到啦" width="320" height="320" style="height:auto">
+        </div>
+        <div class="meta">
+          <button class="navbtn" id="prev" aria-label="上一张"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+          <div aria-live="polite"><h2 id="name"></h2><span id="slug"></span></div>
+          <button class="navbtn" id="next" aria-label="下一张"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+        <button class="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5Q15 3 13 3H5Q3 3 3 5V13Q3 15 5 15"/></svg><span>复制 PNG</span></button>
+        <div class="row">
+          <a id="small" download><svg viewBox="0 0 24 24" aria-hidden="true"><path id="dl" d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>148 px</a>
+          <a id="big" download><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#dl"/></svg>320 px</a>
+        </div>
+        <p id="message" role="status" hidden></p>
+        <p id="local-help" hidden>本地打开时，部分浏览器限制一键复制和下载。可右键或长按上方大图复制，也可点选尺寸再另存图片。</p>
+      </section>
+    </aside>
+  </main>
+  <footer><span>人物形象来自 zipzippipe<br>图片仅供个人使用，商用或二次发布需另行取得许可。</span><button id="top">回到顶部 ↑</button></footer>
+</div>
+<dialog aria-labelledby="name"><button class="close" aria-label="关闭预览"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></dialog>
+<script>
+'use strict';
+const embedded = null;
+const src = (folder, id) => embedded?.[folder][id] || folder + '/' + id + '.png';
+const localFiles = !embedded && location.protocol === 'file:';
+const groups = {
+  日常: ['roger 收到啦 接单敬礼收到好的ok','working 敲代码 干活键盘写代码加班工作编程','queue 排队中 等卡等待沙漏','coffee 喝杯咖啡 喝咖啡摸鱼休息马克杯小憩','note 记下来 做笔记记录铅笔笔记本','morning 早安 早上好太阳伸懒腰','night 晚安 睡觉枕头弯月睡眠','bye 下班啦 拜拜再见收工挥手告别'],
+  进展: ['passed 测试全过 通过成功绿勾对勾','nice 点赞 棒赞大拇指','gain 涨了 指标上涨涨分上升折线图','launch 启动 开始起飞火箭任务启动','lightbulb 有灵感了 灯泡想到了主意','ship 交付 快递纸箱打包完成','party 庆祝 撒花开心彩纸礼花','fix 修好了 已修复扳手ok'],
+  思考: ['inspect 查日志 放大镜排查观察','dizzy 晕乎乎 迷惑转圈头晕','compare 核对一下 对比核对口径红叉绿勾','think 让我想想 思考想想疑问问号','shock 啊？ 惊讶震惊吃惊','lost 线索乱了 头大乱线发愁','sample 抽个样 抽样试管实验','doubt 真的假的 怀疑半信半疑斜视'],
+  吐槽: ['bug 又是它 老问题复现报错红叉电脑无语','stop 先停一下 暂停停止等等手掌','rerun 又要重训 重跑循环刷新','squish 抓虫 敲打锤子木锤虫子','oom 显存爆了 显存不足显卡崩溃冒烟','nope 打叉 红叉拒绝不行','fire 鼓嘴喷火 生气吐火火焰','push 再冲一次 加油努力握拳斗志'],
+  低落: ['oops 我的锅 对不起认错道歉哭泪','spent 累瘫 没电好累灵魂出窍','diverged 实验跑飞 爆炸发散烧瓶','timeout 等到超时 闹钟焦急冒汗','down 掉分了 下降下跌折线图','disconnect 断线了 断开连接断网插头电火花','empty 啥也没有 零结果没有空空如也','rain 小失落 下雨难过乌云'],
+  互动: ['love 比心 喜欢爱心','hide 探头 偷看躲藏门框','wish 许个愿 祈祷许愿流星','flowers 送花 致谢 谢谢 感谢 鲜花','blush 害羞 被夸脸红捂脸','hug 抱抱 拥抱安慰','snack 递饼干 零食曲奇分享','awkward 小尴尬 流汗冷汗苦笑']
+};
+const $ = selector => document.querySelector(selector);
+const preview = $('.preview'), dialog = $('dialog'), mobile = matchMedia('(max-width:960px)');
+const search = $('input'), large = $('#large'), message = $('#message');
+$('link[rel="icon"]').href = $('#brand-mark').src = src('stickers', 'working');
+$('#empty img').src = src('stickers', 'empty');
+$('#local-help').hidden = !localFiles;
+const entries = Object.entries(groups).flatMap(([category, rows]) => rows.map(row => {
+  const [id, title] = row.split(' ');
+  const button = document.createElement('button');
+  button.className = 'tile';
+  button.title = title + ' · ' + id;
+  const image = new Image();
+  image.src = src('hd', id);
+  image.alt = '';
+  button.append(image, title);
+  button.addEventListener('click', () => select(id, true));
+  return {category, id, title, button, keys: (category + ' ' + row).toLowerCase()};
+}));
+let category = '全部', current, results;
+for (const name of ['全部', ...Object.keys(groups)]) {
+  const button = document.createElement('button');
+  button.textContent = name;
+  button.onclick = () => {category = name; filter()};
+  $('nav').append(button);
+}
+function filter() {
+  const terms = search.value.toLowerCase().trim().replace(/\.png$/, '').split(/\s+/);
+  results = entries.filter(item => (category === '全部' || item.category === category) && terms.every(word => item.keys.includes(word)));
+  for (const button of $('nav').children) button.setAttribute('aria-pressed', button.textContent === category);
+  $('#items').replaceChildren(...results.map(item => item.button));
+  $('#count').textContent = results.length + ' 张';
+  $('#empty').hidden = !!results.length;
+  $('#side').hidden = !results.length;
+  if (results.length) select(results.includes(current) ? current.id : results[0].id);
+}
+function select(id, show = false) {
+  current = results.find(item => item.id === id);
+  for (const item of results) item.button.setAttribute('aria-pressed', item === current);
+  $('#name').textContent = current.title;
+  $('#slug').textContent = id + '.png';
+  large.src = src('hd', id);
+  large.alt = '大肥鱼 · ' + current.title;
+  for (const [selector, folder, size] of [['#small', 'stickers', 148], ['#big', 'hd', 320]]) {
+    const link = $(selector);
+    link.href = src(folder, id);
+    link.download = id + '.png';
+    if (localFiles) {link.target = '_blank'; link.rel = 'noopener'}
+    link.title = (localFiles ? '打开后可另存 ' : '下载 ') + size + ' × ' + size + ' PNG';
+    link.setAttribute('aria-label', link.title);
+  }
+  $('#prev').disabled = $('#next').disabled = results.length < 2;
+  message.hidden = true;
+  if (show && mobile.matches) {dialog.append(preview); dialog.showModal()}
+}
+function move(delta) {
+  if (!results.length) return;
+  select(results[(results.indexOf(current) + delta + results.length) % results.length].id);
+  if (!dialog.open) current.button.scrollIntoView({block:'nearest'});
+}
+$('#prev').onclick = () => move(-1);
+$('#next').onclick = () => move(1);
+$('#top').onclick = () => scrollTo(0, 0);
+$('#clear').onclick = () => {search.value = ''; category = '全部'; filter(); search.focus()};
+$('.close').onclick = () => dialog.close();
+dialog.onclose = () => $('#side').append(preview);
+dialog.onclick = e => {if (e.target === dialog) dialog.close()};
+mobile.addEventListener('change', () => {if (dialog.open) dialog.close()});
+search.oninput = filter;
+document.addEventListener('keydown', e => {
+  if (e.target === search || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+  if (e.key === '/' && !dialog.open) {e.preventDefault(); search.focus()}
+  if (['ArrowLeft','ArrowRight'].includes(e.key) && (dialog.open || !mobile.matches)) {
+    move(e.key === 'ArrowLeft' ? -1 : 1);
+    if (e.target.classList.contains('tile')) current.button.focus();
+  }
+});
+$('.copy').onclick = async function () {
+  const item = current;
+  this.disabled = true;
+  try {
+    if (!navigator.clipboard?.write || !window.ClipboardItem) throw Error();
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 320;
+    const png = large.decode().then(() => {
+      if (current !== item) throw Error();
+      canvas.getContext('2d').drawImage(large, 0, 0);
+      return new Promise((resolve,reject) => canvas.toBlob(blob => blob ? resolve(blob) : reject(), 'image/png'));
+    });
+    await navigator.clipboard.write([new ClipboardItem({'image/png': png})]);
+    message.textContent = '已复制「' + item.title + '」';
+  } catch {
+    message.textContent = localFiles ? '请改用手动复制。' : '未能复制。请右键或长按上方大图，选择「复制图片」。';
+  } finally {
+    if (current === item) message.hidden = false;
+    this.disabled = false;
+  }
+};
+filter();
+</script>
+</body>
+</html>
