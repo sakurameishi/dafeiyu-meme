@@ -1,0 +1,41 @@
+{
+  "name": "dafeiyu-meme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "大肥鱼 · Big Fat Fish，DeepSeek Harness 桌面聊天的 48 枚本地贴纸",
+  "license": "SEE LICENSE IN ARTWORK.md",
+  "type": "module",
+  "main": "./plugin/host.mjs",
+  "exports": {
+    ".": "./plugin/host.mjs",
+    "./client": "./plugin/client.js",
+    "./locale/*.json": "./plugin/locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "files": [
+    "cordis.patch.yml",
+    "plugin/host.mjs",
+    "plugin/client.js",
+    "plugin/locale/*.json",
+    "LICENSE",
+    "ARTWORK.md"
+  ],
+  "scripts": {
+    "build:plugin": "node plugin/build.mjs",
+    "test:plugin": "node --test test/plugin.test.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
